@@ -20,5 +20,12 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
     vim.opt.expandtab = true
     vim.opt.autoindent = true
     vim.opt.smartindent = true
-  end
+  end,
+})
+vim.api.nvim_create_autocmd({ "FileType" }, {
+  pattern = { "javascript", "javascriptreact", "typescript", "typescriptreact" },
+  callback = function()
+    vim.opt.tabstop = 2
+    vim.opt.shiftwidth = 2
+  end,
 })
