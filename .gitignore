@@ -1,4 +1,15 @@
-btop/
-htop/
-composer/
-configstore/
+# Fish local config
+fish/.config/fish/config-local.fish
+fish/.config/fish/fish_variables
+fish/.config/fish/functions/*
+!.gitkeep
+
+# Tmux
+tmux/.config/tmux/plugins
+
+# Lazygit
+lazygit/.config/lazygit/state.yml
+
+# nvim
+nvim/.config/nvim/lazy-lock.json
+nvim/.config/nvim/lazyvim.json
