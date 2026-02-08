@@ -7,6 +7,7 @@ ZSH_THEME="oxide"
 plugins=(
   git
   zsh-nvm
+  z
 )
 
 source $ZSH/oh-my-zsh.sh
@@ -27,6 +28,7 @@ alias ll="ls -lah"
 alias gs="git status"
 alias gp="git pull"
 alias vim="nvim"
+alias tmux-ide="~/.dotfiles/scripts/tmux-ide"
 
 # Load custom plugins
 for file in $ZSH/custom/plugins/**/*.zsh; do
