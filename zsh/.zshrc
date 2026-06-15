@@ -29,6 +29,7 @@ alias gs="git status"
 alias gp="git pull"
 alias vim="nvim"
 alias tmux-ide="~/.dotfiles/scripts/tmux-ide"
+alias tmux-new="~/.dotfiles/scripts/tmux-new"
 
 # Load custom plugins
 for file in $ZSH/custom/plugins/**/*.zsh; do

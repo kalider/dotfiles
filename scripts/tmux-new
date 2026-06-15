@@ -1,0 +1,15 @@
+#!/bin/bash
+
+# 1. Ambil nama folder saat ini sebagai nama sesi
+# Menggunakan 'tr' untuk mengganti titik dengan underscore agar nama sesi valid
+SESSION_NAME=$(basename "$PWD" | tr '.' '_')
+
+# 2. Cek apakah sesi sudah ada, jika belum buat yang baru
+tmux has-session -t "$SESSION_NAME" 2>/dev/null
+
+if [ $? != 0 ]; then
+  # Buat sesi baru (detached)
+  tmux new-session -d -s "$SESSION_NAME"
+fi
+
+tmux attach-session -t "$SESSION_NAME"
