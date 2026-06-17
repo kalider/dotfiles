@@ -8,14 +8,4 @@ return {
       },
     },
   },
-  {
-    "nvimtools/none-ls.nvim",
-    optional = true,
-    opts = function(_, opts)
-      opts.sources = vim.tbl_filter(function(source)
-        return source.name ~= "phpcs"
-      end, opts.sources)
-      return opts
-    end,
-  },
 }
