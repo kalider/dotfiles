@@ -35,3 +35,5 @@ alias tmux-new="~/.dotfiles/scripts/tmux-new"
 for file in $ZSH/custom/plugins/**/*.zsh; do
   source $file
 done
+
+export PATH="/home/fatah/.local/bin:$PATH"
