@@ -13,7 +13,7 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
   end,
 })
 vim.api.nvim_create_autocmd({ "FileType" }, {
-  pattern = { "php" },
+  pattern = { "php", "smarty" },
   callback = function()
     vim.opt.tabstop = 4
     vim.opt.shiftwidth = 4
@@ -27,5 +27,30 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
   callback = function()
     vim.opt.tabstop = 2
     vim.opt.shiftwidth = 2
+  end,
+})
+vim.filetype.add({
+  extension = {
+    tpl = "smarty",
+  },
+})
+
+vim.api.nvim_create_autocmd("User", {
+  pattern = "TSUpdate",
+  callback = function()
+    require("nvim-treesitter.parsers").smarty = {
+      install_info = {
+        url = "https://github.com/Kibadda/tree-sitter-smarty",
+        files = { "src/parser.c" },
+        branch = "main",
+        queries = "queries/smarty",
+      },
+    }
+  end,
+})
+vim.api.nvim_create_autocmd({ "BufNewFile", "BufRead" }, {
+  pattern = "*.html.twig",
+  callback = function()
+    vim.opt.filetype = "html.twig"
   end,
 })
