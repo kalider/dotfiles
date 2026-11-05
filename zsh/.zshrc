@@ -29,6 +29,7 @@ alias gs="git status"
 alias gp="git pull"
 alias vim="nvim"
 alias tmux-ide="~/.dotfiles/scripts/tmux-ide"
+alias tmux-ide2="~/.dotfiles/scripts/tmux-ide2"
 alias tmux-new="~/.dotfiles/scripts/tmux-new"
 
 # Load custom plugins
