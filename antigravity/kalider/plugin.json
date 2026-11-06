@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "kalider",
+  "displayName": "Kalider",
+  "version": "1.0.0",
+  "description": "Workflow manager terpusat untuk arsitektur backend dan infrastruktur.",
+  "suggestedPrompts": []
+}
