@@ -1,0 +1,10 @@
+onboarding = false
+
+[theme]
+name = "solarized"
+auto_switch = false
+
+[ui]
+pane_gaps = false
+hide_tab_bar_when_single_tab = true
+pane_outer_borders = false
