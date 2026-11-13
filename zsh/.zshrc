@@ -31,6 +31,7 @@ alias vim="nvim"
 alias tmux-ide="~/.dotfiles/scripts/tmux-ide"
 alias tmux-ide2="~/.dotfiles/scripts/tmux-ide2"
 alias tmux-new="~/.dotfiles/scripts/tmux-new"
+alias herdr-ide="~/.dotfiles/scripts/herdr-ide"
 
 # Load custom plugins
 for file in $ZSH/custom/plugins/**/*.zsh; do
