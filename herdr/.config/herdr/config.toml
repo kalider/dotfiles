@@ -8,3 +8,6 @@ auto_switch = false
 pane_gaps = false
 hide_tab_bar_when_single_tab = true
 pane_outer_borders = false
+
+[ui.toast]
+delivery = "system"
